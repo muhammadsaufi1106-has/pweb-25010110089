@@ -1,0 +1,16 @@
+/* Font lokal dari assets/font */
+@font-face {
+    font-family: "Source Sans 3";
+    font-weight: 400;
+    src: url("../font/source-sans-3-400.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Source Sans 3";
+    font-weight: 600;
+    src: url("../font/source-sans-3-600.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Source Sans 3";
+    font-weight: 700;
+    src: url("../font/source-sans-3-700.woff2") format("woff2");
+}
